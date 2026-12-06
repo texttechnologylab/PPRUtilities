@@ -1,5 +1,5 @@
 # PPRUtilities
-A collection of auxiliary classes for the course **Practical Programming Course** (PPR) in the winter term 2025 / 2026 at Goethe University Frankfurt.
+A collection of auxiliary classes for the course **Practical Programming Course** (PPR) in the winter term 2026 / 2027 at Goethe University Frankfurt.
 
 These classes may be used if permitted in the respective task description.
 

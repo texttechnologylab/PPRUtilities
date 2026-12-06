@@ -1,71 +1,43 @@
 package org.texttechnologylab.data;
 
+import java.text.ParseException;
+import java.util.Date;
 import java.util.List;
 
 /**
- * Interface for mapping a speech
+ * Interface for a speech
  * @author Giuseppe Abrami
  */
-public interface Speech extends PlenaryObject {
+public interface Speech extends ParliamentObject {
 
     /**
-     * Return the agenda item the speech belongs to
+     * Return the Text of the speech
      * @return
      */
-    AgendaItem getAgendaItem();
+    public String getText();
 
     /**
-     * Return all comments in this speech
+     * Return the Speaker
      * @return
      */
-    List<Comment> getComments();
+    public Speaker getSpeaker();
 
     /**
-     * Return the full text of the speech
+     * Get the period
      * @return
      */
-    String getText();
-
-    String getPlainText();
-
-    List<Text> getTexts();
+    public int getWP();
 
     /**
-     * Return the plenary protocol this speechs belongs to
+     * Get the Date
+     * @return
+     * @throws ParseException
+     */
+    public Date getDate() throws ParseException;
+
+    /**
+     * Get the protocolID
      * @return
      */
-    PlenaryProtocol getProtocol();
-
-    /**
-     * Return the speaker of tis speech
-     * @return
-     */
-    Speaker getSpeaker();
-
-    /**
-     * Set the speaker of this speech
-     * @param pSpeaker
-     */
-    void setSpeaker(Speaker pSpeaker);
-
-    /**
-     * Return the length of this speech
-     * @return
-     */
-    int getLength();
-
-    /**
-     * Return all insertions which are no comments
-     * @return
-     */
-    List<Speech> getInsertions();
-
-    /**
-     * Add a text-segment to the speech
-     * @param pText
-     */
-    void addText(Text pText);
-
-
-
+    public int getProtocolID();
 }
