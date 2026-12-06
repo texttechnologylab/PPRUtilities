@@ -154,7 +154,7 @@ public class ParliamentService {
      * @param bsonList
      * @return
      */
-    public List<Speech> getSpeaker(List<Bson> bsonList){
+    public List<Speech> getSpeakers(List<Bson> bsonList){
 
         List<Speech> rList = new ArrayList<>();
 
