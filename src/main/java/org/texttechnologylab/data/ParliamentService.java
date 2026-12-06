@@ -66,7 +66,7 @@ public class ParliamentService {
                     builder.connectTimeout(3000, TimeUnit.SECONDS);
                 })
                 .applyToConnectionPoolSettings(builder -> {
-                    builder.maxConnecting(10);
+                    builder.maxConnecting(5);
                     builder.maxConnectionIdleTime(3600, TimeUnit.SECONDS);
                     builder.maxWaitTime(3600, TimeUnit.SECONDS);
                 })
