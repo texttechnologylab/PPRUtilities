@@ -154,14 +154,14 @@ public class ParliamentService {
      * @param bsonList
      * @return
      */
-    public List<Speech> getSpeakers(List<Bson> bsonList){
+    public List<Speaker> getSpeakers(List<Bson> bsonList){
 
-        List<Speech> rList = new ArrayList<>();
+        List<Speaker> rList = new ArrayList<>();
 
         MongoCursor<Document> rSet = getCollection(SPEAKER_COLLECTION).aggregate(bsonList).allowDiskUse(true).cursor();
 
         while(rSet.hasNext()){
-            rList.add(pFactory.getSpeech(rSet.next()));
+            rList.add(pFactory.getSpeaker(rSet.next()));
         }
 
         return rList;
